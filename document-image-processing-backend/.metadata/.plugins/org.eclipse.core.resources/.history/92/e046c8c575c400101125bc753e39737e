@@ -1,0 +1,5 @@
+package com.docinsites.backend.controller;
+
+public class SummaryController {
+
+}
