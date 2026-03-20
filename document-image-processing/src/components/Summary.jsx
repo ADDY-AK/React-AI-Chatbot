@@ -6,7 +6,7 @@ function Summary({file}) {
 
     console.log(file);
 
-    const ai = new GoogleGenAI({ apiKey: "API_KEY"});
+    const ai = new GoogleGenAI({ apiKey: "AIzaSyDJmqhnzvFmZvqlpMSCpvAM2WkVlKgjino"});
     const [summary, setSummary] = useState("");
     const [status, setStatus] = useState("idle")
 

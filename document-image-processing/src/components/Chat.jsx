@@ -3,7 +3,7 @@ import './Chat.css'
 import { useState } from 'react'
 
 function Chat({file}) {
-    const ai = new GoogleGenAI({ apiKey: "API_KEY"});
+    const ai = new GoogleGenAI({ apiKey: "AIzaSyDJmqhnzvFmZvqlpMSCpvAM2WkVlKgjino"});
     const [messages, setMessages] = useState([]);
     const [input, setInput] = useState("");
 
